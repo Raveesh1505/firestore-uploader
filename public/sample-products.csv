@@ -1,0 +1,4 @@
+id,name,price,active,address.city
+sku-001,Widget,19.99,true,Seattle
+sku-002,Gadget,29.5,false,Portland
+sku-003,Tool,9.99,true,Denver
